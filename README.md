@@ -101,6 +101,15 @@ Você pode acompanhar mais sobre minha jornada e evolução através do **Linked
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
 />
 
+<img 
+    align="left" 
+    alt="C" 
+    title="C"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/C_Programming_Language.svg/500px-C_Programming_Language.svg.png?_=20201031132917" 
+/>
+
 <br/>
 <br/>
 
