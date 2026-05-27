@@ -21,9 +21,9 @@
 
 
 
-Me chamo **Leonan Pinheiro Costa**, sou estudante de Ciência da Computação e atualmente estou em constante evolução na área de tecnologia. Tenho grande interesse por desenvolvimento web e estou construindo uma base sólida em programação, aprendendo na prática e buscando melhorar todos os dias. Sou dedicado, disciplinado e gosto de me desafiar tanto nos estudos quanto na vida pessoal, sempre buscando crescimento contínuo. Além da tecnologia, também tenho interesse por esportes, o que contribui para minha organização, foco e constância.
+Me chamo **Leonan Pinheiro Costa**, sou estudante de Ciência da Computação e atualmente estou em constante evolução na área de tecnologia. Tenho grande interesse por Análise de Dados e sigo construindo uma base sólida, aprendendo na prática e buscando melhorar todos os dias. Sou dedicado, disciplinado e gosto de me desafiar tanto nos estudos quanto na vida pessoal, sempre buscando crescimento contínuo. Além da tecnologia, também tenho interesse por esportes, o que contribui para minha organização, foco e constância.
 
-Atualmente, estou desenvolvendo meus conhecimentos em **Git, GitHub, HTML, CSS, JavaScript, TypeScript e Python**  com o objetivo de me tornar um desenvolvedor cada vez mais completo.
+Atualmente, estou desenvolvendo meus conhecimentos em **Git, GitHub, Power BI, SQL, Python e AWS**  com o objetivo de me tornar um desenvolvedor cada vez mais completo.
 
 Você pode acompanhar mais sobre minha jornada e evolução através do **LinkedIn**: https://www.linkedin.com/in/leonanpinheirocosta/
 
@@ -34,7 +34,7 @@ Você pode acompanhar mais sobre minha jornada e evolução através do **Linked
 
 
 ### 🧠 O que eu faço
-* 💻 Estudando desenvolvimento web (HTML, CSS e Git)
+* 💻 Estudando Dados 
 * 📚 Aprendendo lógica de programação
 * 🔧 Praticando versionamento com Git & GitHub
 * 🚀 Construindo projetos para ganhar experiência
